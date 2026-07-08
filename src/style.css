@@ -1,0 +1,4 @@
+/* глобальные стили-сброс, специфика компонентов - в самих компонентах */
+:root {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
